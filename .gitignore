@@ -1,0 +1,13 @@
+# Ignore the Database
+*.db
+
+# Ignore Secrets (We will use this soon)
+.env
+
+# Ignore Python compilation junk (Cached files)
+__pycache__/
+*.pyc
+
+# Ignore Virtual Environment (if you had one)
+venv/
+env/
